@@ -22,7 +22,7 @@ import os #import os model to finding different file name from folder
 #     cv.imshow('man',img)
 #     cv.waitKey(0)
 #-----------------------------------------------------------------------------
-
+#i hour complete
 
 cv.waitKey(0)
 cv.destroyAllWindows()
